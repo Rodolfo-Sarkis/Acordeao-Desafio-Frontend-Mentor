@@ -1,0 +1,95 @@
+body {
+    background-color: hsl(275, 100%, 97%);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: "Work Sans", sans-serif;
+}
+
+header {
+    width: 100%;
+}
+
+.header-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;      /* Centraliza verticalmente */
+    justify-content: center;  /* Centraliza horizontalmente */
+    padding: 2rem;
+}
+
+.card {
+    background-color: white;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    height: 500px;
+    padding: 2rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    margin-top: -400px; /* Ajuste esse valor conforme necessário */
+    z-index: 1;         /* Garante que o card fique acima do header */
+    position: relative;
+    color: hsl(292, 42%, 14%);
+}
+
+.card-icon {
+    color: hsl(292, 16%, 49%);
+}
+    
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem
+}
+
+.card-header h1 {
+    font-size: 2.5rem; /* Ajuste o valor conforme desejar */
+    font-weight: 700;
+}
+
+.card p {
+    margin: 0;
+    padding: 2rem 0;
+    display: flex;
+    align-items: center; /* Alinha texto e ícone verticalmente */
+    justify-content: space-between; /* Espaço entre texto e ícone */
+    gap: 1rem; /* Espaço entre texto e ícone */
+    font-weight: 700;
+}
+
+.card p + p {
+    border-top: 1px solid #eee;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.card p img {
+    width: 30px; /* Ajuste o tamanho do ícone conforme desejar */
+    height: 30px;
+    cursor: pointer;
+}
+
+.resposta {
+    font-weight: 400;
+    color: hsl(292, 16%, 49%);
+    padding: 1rem 0 1rem 0;
+    display: none;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
